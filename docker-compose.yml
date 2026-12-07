@@ -9,7 +9,7 @@ services:
     networks:
       default:
       uniget:
-        aliases: [auth-redis]
+        aliases: [auth-redis, queue-redis]
     ports:
       - "127.0.0.1:6379:6379"
     healthcheck:
